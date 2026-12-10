@@ -19,7 +19,7 @@
 				if($comeBack == 'sucess'){
 					$message = "There is a new email address subcribed to the RCL Newsletter! \r\n";
 					$message .= $email."\r\n";				
-					$email_to = 'cbell@rclsolar.com, nicole@rclsolar.com ,';
+					$email_to = 'marlyn@rclsolar.com , kelly@rclsolar.com';
 					//echo $email_to;
 					emailForms('Newsletter Subscription', $email_to, $message);
 					echo "<script type='text/javascript'>window.top.location='newsletterResponse.php'</script>"; exit;

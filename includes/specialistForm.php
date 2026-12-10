@@ -99,7 +99,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 				$message .= $email."       Phone - ".$phone."\r\n";
 				$message .= $firstName." heard about RCL from ".$ref." ".$referral;
 				//$message = wordwrap($message, 70, "\r\n");
-				$email_to = 'nicole@rclsolar.com , marlyn@rclsolar.com,'.$sEmail;
+				$email_to = 'kelly@rclsolar.com, nicole@rclsolar.com , marlyn@rclsolar.com,'.$sEmail;
 				//$email_to = 'don@whiteoakwebdesign.com';
 				//echo $email_to;
 				emailForms('New Customer Contact us submission', $email_to, $message);
@@ -115,7 +115,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 			$message .= $firstName." heard about RCL from ".$ref." ".$referral;
 			$message .= "\r\n" . "Their message is: " . $contactnote;
 			//$message = wordwrap($message, 70, "\r\n");
-			$email_to = 'nicole@rclsolar.com , marlyn@rclsolar.com,'.$sEmail;
+			$email_to = 'kelly@rclsolar.com , marlyn@rclsolar.com,'.$sEmail;
 			//$email_to = 'don@whiteoakwebdesign.com';
 			//echo $email_to;
 			emailForms('Existing Customer Contact us submission', $email_to, $message);

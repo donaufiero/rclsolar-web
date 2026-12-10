@@ -103,7 +103,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 				$message .= $email."       Phone - ".$phone."\r\n";
 				$message .= $name." referred by ".$yname;
 				//$message = wordwrap($message, 70, "\r\n");
-				$email_to = 'cbell@rclsolar.com, nicole@rclsolar.com , marlyn@rclsolar.com'.$sEmail;
+				$email_to = 'kelly@rclsolar.com , marlyn@rclsolar.com'.$sEmail;
 				//$email_to = 'cbell@rclsolar.com, nicole@rclsolar.com ,';
 				//echo $email_to;
 				emailForms('Referral submission', $email_to, $message);
