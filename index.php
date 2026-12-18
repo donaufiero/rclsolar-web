@@ -9,8 +9,6 @@ include ('includes/head.php'); ?>
     <?php include ('includes/header.php'); ?>
     <?php include ('includes/swiper.php'); ?>
     <?php include ('includes/homePageForm.php'); ?>
-    <?php //include ('includes/popularCategories.php'); ?>
-      <?php // include('includes/2Column.php'); ?>
       <?php include ('includes/specialistsHome.php'); ?>
      <?php include ('includes/ourAdvantages.php'); ?>
     <?php include ('includes/recentHome.php'); ?>
