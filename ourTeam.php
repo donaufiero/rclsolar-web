@@ -28,15 +28,18 @@
       </div>
     </section>
 
-    <!--Section Our Services-->
+<?php
+	// Sections and their headings are managed in the admin (Team > Groups).
+	foreach(getTeamGroups('team') as $group){
+		$team = getTeam('All', $group['slug']);
+		if(!$team) continue;
+?>
     <section class="section-md bg-dark text-center text-sm-left">
       <div class="container">
-        <h2>Leadership</h2>
+        <h2><?php echo htmlspecialchars($group['heading']); ?></h2>
         <hr>
         <div class="row offset-11 text-left clearleft-custom-6">
-<?php 
-		$team = getTeam('All','leadership');
-			//print_r($Specialist);
+<?php
 		foreach($team as $key => $value){
           echo'<div class="col-xs-12 col-sm-6 col-md-4">';
             echo'<div class="thumbnail thumbnail-3">';
@@ -56,105 +59,10 @@
           echo'</div>';
 		}
 ?>
-
         </div>
       </div>
     </section>
-	    <!--Section Our Services-->
-    <section class="section-md bg-dark text-center text-sm-left">
-      <div class="container">
-        <h2>Office Staff</h2>
-        <hr>
-        <div class="row offset-11 text-left clearleft-custom-6">
-<?php 
-		$team = getTeam('All', 'office');
-			//print_r($Specialist);
-		foreach($team as $key => $value){
-          echo'<div class="col-xs-12 col-sm-6 col-md-4">';
-            echo'<div class="thumbnail thumbnail-3">';
-              echo'<a href="'.$value['page'].'" class="img-link">';
-                echo'<img src="'.$value['picture'].'" width="320" height="320" alt="">';
-              echo'</a>';
-              echo'<div class="caption">';
-                echo'<h5>';
-                  echo'<a href="'.$value['page'].'" class="text-sushi">'.htmlspecialchars($value['fname']).' '.htmlspecialchars($value['lname']).'</a>';
-                echo'</h5>';
-				echo'<h6>';
-					echo $value['title'];
-				echo'</h6>';
-                echo'<p>'.substr($value['about'],0,100).'</p>';
-              echo'</div>';
-            echo'</div>';
-          echo'</div>';
-		}
-?>
-
-        </div>
-      </div>
-    </section>
-    <section class="section-md bg-dark text-center text-sm-left">
-      <div class="container">
-        <h2>Sales Staff</h2>
-        <hr>
-        <div class="row offset-11 text-left clearleft-custom-6">
-<?php 
-		$team = getTeam('All', 'sales');
-			//print_r($Specialist);
-		foreach($team as $key => $value){
-          echo'<div class="col-xs-12 col-sm-6 col-md-4">';
-            echo'<div class="thumbnail thumbnail-3">';
-              echo'<a href="'.$value['page'].'" class="img-link">';
-                echo'<img src="'.$value['picture'].'" width="320" height="320" alt="">';
-              echo'</a>';
-              echo'<div class="caption">';
-                echo'<h5>';
-                  echo'<a href="'.$value['page'].'" class="text-sushi">'.htmlspecialchars($value['fname']).' '.htmlspecialchars($value['lname']).'</a>';
-                echo'</h5>';
-				echo'<h6>';
-					echo $value['title'];
-				echo'</h6>';
-                echo'<p>'.substr($value['about'],0,100).'</p>';
-              echo'</div>';
-            echo'</div>';
-          echo'</div>';
-		}
-?>
-
-        </div>
-      </div>
-    </section>
-    <!--Section Our Services-->
-    <section class="section-md bg-dark text-center text-sm-left">
-      <div class="container">
-        <h2>Solar Installers</h2>
-        <hr>
-        <div class="row offset-11 text-left clearleft-custom-6">
-<?php 
-		$team = getTeam('All','installer');
-			//print_r($Specialist);
-		foreach($team as $key => $value){
-          echo'<div class="col-xs-12 col-sm-6 col-md-4">';
-            echo'<div class="thumbnail thumbnail-3">';
-              echo'<a href="'.$value['page'].'" class="img-link">';
-                echo'<img src="'.$value['picture'].'" width="320" height="320" alt="">';
-              echo'</a>';
-              echo'<div class="caption">';
-                echo'<h5>';
-                  echo'<a href="'.$value['page'].'" class="text-sushi">'.htmlspecialchars($value['fname']).' '.htmlspecialchars($value['lname']).'</a>';
-                echo'</h5>';
-				echo'<h6>';
-					echo $value['title'];
-				echo'</h6>';
-                echo'<p>'.substr($value['about'],0,100).'</p>';
-              echo'</div>';
-            echo'</div>';
-          echo'</div>';
-		}
-?>
-
-        </div>
-      </div>
-    </section>
+<?php } ?>
    <?php include('includes/smallFooter.php'); ?>
 </body>
 

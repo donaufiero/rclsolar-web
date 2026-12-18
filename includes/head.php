@@ -39,6 +39,18 @@
 <?php include('includes/common.php'); ?>
 <?php include('includes/db.php'); ?>
 <?php include('includes/functions.php'); ?>
+<?php
+	// Contact info from the admin (Settings). Falls back to the defaults in common.php.
+	$siteConfig = getSiteConfig();
+	$hqAddress = $siteConfig['address'] ?? $hqAddress;
+	$hqEmail = $siteConfig['email'] ?? $hqEmail;
+	$hqPhone = $siteConfig['phone'] ?? $hqPhone;
+	$hqPhone2 = $siteConfig['phone2'] ?? $hqPhone2;
+	$hqFax = $siteConfig['fax'] ?? $hqFax;
+	$facebook = $siteConfig['facebook'] ?? $facebook;
+	$twitter = $siteConfig['twitter'] ?? $twitter;
+	$instagram = $siteConfig['instagram'] ?? $instagram;
+?>
 
 <SCRIPT LANGUAGE="JavaScript">
  function addDashes(f){

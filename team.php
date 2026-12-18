@@ -1,6 +1,6 @@
 <?php 
 
-$title = ucfirst($_GET['member'])." | RCL Solar | New Jerseys Premier Solar Installer! Since 1999";
+$title = htmlspecialchars(ucfirst($_GET['member'] ?? ''))." | RCL Solar | New Jerseys Premier Solar Installer! Since 1999";
 include ('includes/head.php');
 
 

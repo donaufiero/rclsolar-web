@@ -1,13 +1,12 @@
 <?php
-	$teams = getTeam('All','leadership');
-
+	// Groups ticked "Show on the About page" in the admin (Team > Groups).
+	foreach(getTeamGroups('about') as $group){
+		$teams = getTeam('All', $group['slug']);
+		if(!$teams) continue;
 ?>
-
-
-
 <section class="section-md text-left">
       <div class="container text-center text-sm-left">
-        <h2>Leadership</h2>
+        <h2><?php echo htmlspecialchars($group['heading']); ?></h2>
         <hr>
 		  <div class="row flow-offset-4">
 	<?php foreach($teams as $key => $value){
@@ -38,3 +37,4 @@
         </div>
       </div>
     </section>
+<?php } ?>
