@@ -15,7 +15,7 @@ include ('includes/head.php'); ?>
             <p></p>
             <ol class="breadcrumb">
               <li>
-                <a href="index.html">Home</a>
+                <a href="index.php">Home</a>
               </li>              
               <li class="active">About RCL</li>
             </ol>
@@ -27,21 +27,28 @@ include ('includes/head.php'); ?>
 	<section class="section-md text-left">
       <div class="row">
 		  <div class="col-xs-3">
-			 <img src="images/headshots/bob-and-mae-laroy-200.png" alt="" width="200" height="200">		  
+			 <img src="images/headshots/bob-and-mae-laroy-200.png" alt="Robert and Mae LaRoy, founders of RCL Enterprises" width="200" height="200">		  
 		  </div>
 		  <div class="col-xs-9">
 		  <div class="aboutUs">
-		 <p>Founded in 1999, by Robert and Mae LaRoy, on the principles of hard work, honesty, integrity, impeccable customer service and a fair value. RCL Enterprises has risen to become to go to choice for Solar Panel installation in New Jersey. We offer an affordable and easy path to Solar, drastically reducing your electric costs. </p>
-		 <p>Our Solar services include but not limited to the following (large or small):
-		  	<ul>
-		  		<li>Residential Solar Systems</li>
-				<li>Commercial Solar Systems</li>
-				<li>Non-Profit Solar Systems</li>
-				<li>USDA Grants for Farms</li>
-				<li>Solar Installations</li>
-				<li>Solar Service (all systems)</li>
-		  	</ul>
-		 </p>
+			<h3>Our Mission</h3>
+			<p>At RCL Enterprises, our mission is to help homeowners, businesses, farms, and organizations build, improve, protect, and power their properties through quality construction and innovative solar solutions.</p>
+			<p>As a family-owned and operated company, we take pride in providing dependable service, quality workmanship, and personalized solutions that meet the unique needs of every customer. From residential, commercial, and nonprofit solar systems to agricultural solar opportunities, we offer solutions for projects of every size.</p>
+			<p>Our services go beyond installation. We provide complete solar solutions, including system design and installation, ongoing service, troubleshooting, and support for solar systems of all types, whether installed by RCL or another provider.</p>
+			<p>We believe in making the process easy, affordable, and straightforward while building lasting relationships based on trust, integrity, and a commitment to doing things right.</p>
+			<p><strong>Our goal is simple:</strong> To make a lasting difference in the lives of our customers, the communities we serve, and the generations that follow.</p>
+
+			<h3>Our Services</h3>
+			<ul>
+				<li><strong>Residential Solar</strong> – Solar solutions for homes of every size.</li>
+				<li><strong>Commercial Solar</strong> – Solar systems for businesses and commercial properties.</li>
+				<li><strong>Nonprofit Solar</strong> – Customized solar solutions for nonprofit organizations.</li>
+				<li><strong>Agricultural Solar</strong> – Solar opportunities for farms.</li>
+				<li><strong>Battery Backup &amp; Energy Storage</strong> – Battery storage solutions to help customers store solar energy, maintain backup power, and gain greater energy independence.</li>
+				<li><strong>Solar Installation</strong> – Professional installation of solar systems.</li>
+				<li><strong>Solar Panel Removal &amp; Reinstallation</strong> – Safe removal and reinstallation of existing solar systems to accommodate roof replacements, repairs, and other property improvements.</li>
+				<li><strong>Solar Service &amp; Support</strong> – Troubleshooting, repairs, maintenance, and service for all solar systems, including systems installed by other providers.</li>
+			</ul>
 		  </div>
 		  </div>
 		</div>
