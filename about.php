@@ -26,7 +26,9 @@ include ('includes/head.php'); ?>
     <!--Section Our Team-->
 	<section class="section-md text-left">
       <div class="row">
-		  <div class="col-xs-12">
+		  <div class="col-xs-3">		  
+		  </div>
+		  <div class="col-xs-9">
 		  <div class="aboutUs">
 			<h3>Our Mission</h3>
 			<p>At RCL Enterprises, our mission is to help homeowners, businesses, farms, and organizations build, improve, protect, and power their properties through quality construction and innovative solar solutions.</p>
