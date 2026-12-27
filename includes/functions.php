@@ -159,6 +159,7 @@
 				$teams[$id]['page'] = $row['teamPage'];
 				$teams[$id]['pageId'] = $row['teamPageId'];
 				$teams[$id]['email'] = $row['teamEmail'];
+				$teams[$id]['page_title'] = $row['teamPageTitle'];
 			}
 		}
 		CloseCon($conn);
