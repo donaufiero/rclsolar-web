@@ -120,6 +120,7 @@
 				$id = $row['teamID'];
 				$name = trim($row['teamFirstName']).' '.trim($row['teamLastName']);
 				$Specialist[$id]['name'] = $name;
+				$Specialist[$id]['first_name'] = trim($row['teamFirstName']);
 				$Specialist[$id]['title'] = $row['teamTitle'];
 				$Specialist[$id]['email'] = $row['teamEmail'];
 				$Specialist[$id]['phone'] = $row['teamPhone'];
